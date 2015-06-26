@@ -4,6 +4,7 @@ An error occurred trying to connect: Post https://192.168.xx.xxx:2376/v1.19/cont
 </code>
 
 SOLUTION:
+
 <code>boot2docker delete</code>
 
 <code>boot2docker init</code>
